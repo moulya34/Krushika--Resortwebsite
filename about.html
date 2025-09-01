@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krushika</title>
+    <link rel="stylesheet" href="krushika.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-logo">
+            <img src="./gallery/logo.png" alt="">
+            <h1>Krushika</h1>
+        </a>
+        <ul>
+            <li class="hideOnMobile"><a href="index.html">Home</a></li>
+            <li class="hideOnMobile"><a href="about.html">About</a></li>
+            <li class="hideOnMobile dropdown">
+                <a href="#" class="dropbtn">Village</a>
+                <div class="dropdown-content">
+                    <a href="#">The Sala</a>
+                    <a href="#">Thusha</a>
+                    <a href="#">Honnaru</a>
+                    <a href="#">Aarambha</a>
+                    <a href="#">Other</a>
+                </div>
+            </li>
+            <li class="hideOnMobile"><a href="gallery.html">Gallery</a></li>
+            <li class="hideOnMobile"><a href="blog.html">Blog</a></li>
+            <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><i class="fa-sharp fa-solid fa-bars"></i></a></li>
+        </ul>
+        <ul class="nav-sidebar">
+            <li onclick=hideSidebar()><a href="#"><i class="fa-sharp fa-solid fa-xmark"></i></a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Village</a>
+                <div class="dropdown-content">
+                    <a href="#">The Sala</a>
+                    <a href="#">Thusha</a>
+                    <a href="#">Honnaru</a>
+                    <a href="#">Aarambha</a>
+                    <a href="#">Other</a>
+                </div>
+            </li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about" class="about">
+        <div class="about-cont">
+            <div class="about-top">
+                <h1>About Us</h1>
+                <p>Krushika Farming Community comes together to make a sustainable and luxurious living in the most ethical of ways. Krushika, has over 1000 acres of community farms spanning all directions across bengaluru. Having kept up agriculture since over a decade. now we are looking for people who are passionate about farming to join our community.</p>
+            </div>
+            <div class="about-mid">
+                <div class="about-mid1">
+                    <div class="about-mid-left">
+                        <img src="./gallery/ramesh.jpeg" alt="">
+                    </div>
+                    <div class="about-mid-right">
+                        <h1>VISIONARIES</h1>
+                        <p>Krushika the brainchild of <span>CH Ramesh </span>and <span>SN Ramesh</span> is a novel solution to modern problems and a forethought for decades to come. The partners have made their mark in various sectors, including themed hospitality, aesthetic constructions and eco tourism. Have brought a little bit of environmental and aesthetic consciousness into everything they have done.</p>
+                    </div>
+                </div>
+                <div class="about-mid2">
+                    <div class="about-mid-left2">
+                        <p>The entrepreneurial journey of<span> Girish Naik</span>, has taken him across various domains. Pioneering in many of them, he has always shown inclination towards artistic ventures and working with artists. Made remarkable pursuits in the audio-visual industry. Being a people person, marketing has always fascinated him. With a marketing experience of over a decade and firm belief in work ethics he is an entrepreneur many look upto. His principle of inclusive growth has attracted stability and loyalty in his team.</p>
+                        <p>Originally hailing from research background, <span> Tilak DP </span> -a recipient of a National Award. And over the last decade has home grown a successful tech company called The Minds Corporation -a unique crowdsourcing firm. What started out as a passion for agriculture and a quest for the most ethical venture, resulted in an agri startup known as Nandana Organics. His appreciation for art, nature and environmental policy.</p>
+                    </div>
+                    <div class="about-mid-right2">
+                        <img src="./gallery/kruteam.jpeg" alt="">
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="about-bottom">
+                <div class="about-btm-img">
+                    <img src="/gallery/manjunath.png" alt="">
+                </div>
+                <div class="about-team">
+                    <h1>TEAM</h1>
+                    <img src="/gallery/kru-team.png" alt="">
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h5>Navigation</h5>
+                <ul class="footer-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h5>Contact Us</h5>
+                <p>Krushika - Farming Community,<br>
+                    Site No. 09, 90FT RD,Beside Park<br>
+                    Uttarahalli, Chikkalasandra,<br>
+                    Bengaluru - 560061, KA<br>
+                    Phone: <a href="">9988334455</a> <br>
+                    Email: <a href="">hello@gmail.com</a>
+                </p>
+            </div>
+            <div class="footer-section">
+                <h5>Krushika</h5>
+                <p>Krushika Farming Community: Sustainable, Luxurious Living, Seeking Passionate Farmers.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Thekapila. All Rights Reserved. Designed and Developed by Moulya P L</p>
+            <p>Email: <a href="">krushika@gmail.com</a> | Phone: <a href="">6668889990</a></p>
+        </div>
+    </footer>
+
+    <script src="krushika.js"></script>
+    <script src="https://kit.fontawesome.com/c9f8e1ee01.js" crossorigin="anonymous"></script>
+</body>
+</html>

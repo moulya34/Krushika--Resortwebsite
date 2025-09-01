@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krushika</title>
+    <link rel="stylesheet" href="krushika.css">
+    
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-logo">
+            <img src="./gallery/logo.png" alt="">
+            <h1>Krushika</h1>
+        </a>
+        <ul>
+            <li class="hideOnMobile"><a href="index.html">Home</a></li>
+            <li class="hideOnMobile"><a href="about.html">About</a></li>
+            <li class="hideOnMobile dropdown">
+                <a href="#" class="dropbtn">Village</a>
+                <div class="dropdown-content">
+                    <a href="#">The Sala</a>
+                    <a href="#">Thusha</a>
+                    <a href="#">Honnaru</a>
+                    <a href="#">Aarambha</a>
+                    <a href="#">Other</a>
+                </div>
+            </li>
+            <li class="hideOnMobile"><a href="gallery.html">Gallery</a></li>
+            <li class="hideOnMobile"><a href="blog.html">Blog</a></li>
+            <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><i class="fa-sharp fa-solid fa-bars"></i></a></li>
+        </ul>
+        <ul class="nav-sidebar">
+            <li onclick=hideSidebar()><a href="#"><i class="fa-sharp fa-solid fa-xmark"></i></a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Village</a>
+                <div class="dropdown-content">
+                    <a href="#">The Sala</a>
+                    <a href="#">Thusha</a>
+                    <a href="#">Honnaru</a>
+                    <a href="#">Aarambha</a>
+                    <a href="#">Other</a>
+                </div>
+            </li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</head>
+        <body>
+            <section class="gal">
+                <div class="gallery-heading">
+                    <h1>Photo Gallery</h1>
+                </div>
+        
+                <div class="gallery">
+                    <img src="./gallery/background/backg1.jpeg" alt="Image 1">
+                    <img src="./gallery/background/crop.jpg" alt="Image 2">
+                    <img src="./gallery/background/farming-6959638_1280.jpg" alt="Image 3">
+                    <img src="./gallery/background/field-6288341_1280.jpg" alt="Image 4">
+                    <img src="./gallery/background/mountains-190055_1280.jpg" alt="Image 6">
+                    <img src="./gallery/background/sunflowers-1853323_1280.jpg" alt="Image 7">
+                </div>
+        
+                <div class="popup" id="popup">
+                    <span class="arrow left-arrow" onclick="changeImage(-1)">&#10094;</span>
+                    <div class="popup-content">
+                        <span class="close" onclick="closePopup()">&times;</span>
+                        <img id="popup-img" src="" alt="Popup Image">
+                    </div>
+                    <span class="arrow right-arrow" onclick="changeImage(1)">&#10095;</span>
+                    <button class="zo zoom-button" onclick="zoomIn()">+</button>
+                    <button class="zo reset-button" onclick="resetZoom()">-</button>
+                </div>
+                              
+            </section>
+    
+            <script>
+            const images = document.querySelectorAll('.gallery img');
+            const popup = document.getElementById('popup');
+            const popupImg = document.getElementById('popup-img');
+            let currentIndex = 0;
+    
+            images.forEach((img, index) => {
+                img.addEventListener('click', () => {
+                    currentIndex = index;
+                    showPopup(currentIndex);
+                });
+            });
+    
+            function showPopup(index) {
+                popupImg.src = images[index].src;
+                popup.style.display = 'block';
+            }
+    
+            function closePopup() {
+                popup.style.display = 'none';
+            }
+    
+            function changeImage(n) {
+                currentIndex += n;
+                if (currentIndex >= images.length) {
+                    currentIndex = 0;
+                }
+                if (currentIndex < 0) {
+                    currentIndex = images.length - 1;
+                }
+                showPopup(currentIndex);
+            }
+            function zoomIn() {
+            popupImg.style.transform = 'scale(1.5)';
+            }
+
+            function resetZoom() {
+            popupImg.style.transform = 'scale(1)';
+            }
+            popupImg.addEventListener('click', function() {
+                if (popupImg.requestFullscreen) {
+                    popupImg.requestFullscreen();
+                } else if (popupImg.msRequestFullscreen) {
+                    popupImg.msRequestFullscreen();
+                } else if (popupImg.mozRequestFullScreen) {
+                    popupImg.mozRequestFullScreen();
+                } else if (popupImg.webkitRequestFullscreen) {
+                    popupImg.webkitRequestFullscreen();
+                }
+            });
+            </script>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h5>Navigation</h5>
+                <ul class="footer-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">villge</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h5>Contact Us</h5>
+                <p>Krushika - Farming Community,<br>
+                    Site No. 09, 90FT RD, Beside Park<br>
+                    Uttarahalli, Chikkalasandra,<br>
+                    Bengaluru - 560061, KA<br>
+                    Phone: <a href="">9988334455</a> <br>
+                    Email: <a href="">hello@gmail.com</a>
+                </p>
+            </div>
+            <div class="footer-section">
+                <h5>Krushika</h5>
+                <p>Krushika Farming Community: Sustainable, Luxurious Living, Seeking Passionate Farmers.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Thekapila. All Rights Reserved. Designed and Developed by Moulya P L</p>
+            <p>Email: <a href="">krushika@gmail.com</a> | Phone: <a href="">6668889990</a></p>
+        </div>
+    </footer>
+
+    <script src="krushika.js"></script>
+    <script src="https://kit.fontawesome.com/c9f8e1ee01.js" crossorigin="anonymous"></script>
+</body>
+</html>

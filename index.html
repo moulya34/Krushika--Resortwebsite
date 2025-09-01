@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krushika</title>
+    <link rel="stylesheet" href="krushika.css">
+</head>
+<body>
+    <nav id="navbar">
+        <a href="index.html" class="nav-logo">
+            <img src="./gallery/logo.png" alt="">
+            <h1>Krushika</h1>
+        </a>
+        <ul>
+            <li class="hideOnMobile"><a href="#">Home</a></li>
+            <li class="hideOnMobile"><a href="about.html">About</a></li>
+            <li class="hideOnMobile dropdown">
+                <a href="#" class="dropbtn">Village</a>
+                <div class="dropdown-content">
+                    <a href="#">The Sala</a>
+                    <a href="#">Thusha</a>
+                    <a href="#">Honnaru</a>
+                    <a href="#">Aarambha</a>
+                    <a href="#">Other</a>
+                </div>
+            </li>
+            <li class="hideOnMobile"><a href="gallery.html">Gallery</a></li>
+            <li class="hideOnMobile"><a href="blog.html">Blog</a></li>
+            <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><i class="fa-sharp fa-solid fa-bars"></i></a></li>
+        </ul>
+        <ul class="nav-sidebar">
+            <li onclick=hideSidebar()><a href="#"><i class="fa-sharp fa-solid fa-xmark"></i></a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Village</a>
+                <div class="dropdown-content">
+                    <a href="#">The Sala</a>
+                    <a href="#">Thusha</a>
+                    <a href="#">Honnaru</a>
+                    <a href="#">Aarambha</a>
+                    <a href="#">Other</a>
+                </div>
+            </li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="hero" id="hero">
+        <div class="hero-welcom">
+            <h1>Welcome to <span>Krushika</span></h1>
+        </div>
+        <div class="hero-content">
+            <div class="hero-content1 active">
+                <h1>ANSWER TO GLOBAL ISSUES</h1>
+                <h2>Krushika is designed to resolve a lot of ethical, environmental and social issues of the world and India.</h2>
+            </div>
+            <div class="hero-content2">
+                <h1>AYUR WELLNESS CENTER</h1>
+                <h2>Krushika Farms provide healthcare and wellness at the click of a button.</h2>
+            </div>
+            <div class="hero-content3">
+                <h1>AGRI TOURISM AT EACH FARM</h1>
+                <h2>To share the farming saga of Krushika to the world and to provide state of the art work infrastructure at the farm.</h2>
+            </div>
+            <div class="hero-content4">
+                <h1>AGRICULTURE FOR NUTRITION</h1>
+                <h2>At Krushika we preserve land as food banks and not timber forests.</h2>
+            </div>
+        </div>
+        <button id="menu-toggle">PROJECTS</button>
+        <div class="menu">
+            <a href="#" class="menu-item">The sala</a>
+            <a href="#" class="menu-item">Thusha</a>
+            <a href="#" class="menu-item">Honnaru</a>
+            <a href="#" class="menu-item">Aarambha</a>
+            <a href="#" class="menu-item">Other</a>
+        </div>
+    </section>
+<!-- 
+    <section class="split-section">
+        <div class="split-cont">
+            <div class="split-sect1">
+                <div class="left-side">
+                    <div class="links">
+                        <a href="#">The Sala</a>
+                        <a href="#">Thusha Farms</a>
+                        <a href="#">Honnaru</a>
+                    </div>
+                    <div class="video-cont">
+                        <video autoplay muted loop playsinline class="split-section-video">
+                            <source src="./video/rice_-_37663 (1080p).mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="links">
+                        <a href="#">Aarambha</a>
+                        <a href="#">The kapila</a>
+                        <a href="#">Other Farms</a>
+                    </div>
+                </div>
+            </div>
+            <div class="split-sect2">
+                <div class="right-side">
+                    <h1>MAP</h1>
+                    <div id="map"><iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15557.301164476254!2d77.5376039!3d12.8867926!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3fa863557129%3A0x4f325b58ceeb1b35!2sKrushika%20Farming%20Community!5e0!3m2!1sen!2sin!4v1710823555581!5m2!1sen!2sin" width="400" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <div class="slider" id="slider">
+        <div class="list">
+         <div class="item active">
+             <img src="./gallery/background/backg1.jpeg">
+             <div class="content">
+                 <p>slider 1</p>
+                 <h2>The Sala</h2>
+                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis, ipsum? Aperiam quidem aliquid doloremque sed odit repudiandae molestias voluptas ipsum praesentium illo quas dolorem quo quis, tenetur eveniet est consequatur!</p>
+                 <a href="#">Tap here to Visit</a>
+             </div>
+         </div>
+         <div class="item">
+             <img src="./gallery/background/crop.jpg">
+             <div class="content">
+                 <p>slider 2</p>
+                 <h2>Thusha farm</h2>
+                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis, ipsum? Aperiam quidem aliquid doloremque sed odit repudiandae molestias voluptas ipsum praesentium illo quas dolorem quo quis, tenetur eveniet est consequatur!</p>
+                 <a href="#">Tap here to Visit</a>
+             </div>
+         </div>
+         <div class="item">
+             <img src="./gallery/background/farming-6959638_1280.jpg">
+             <div class="content">
+                 <p>slider 3</p>
+                 <h2>Honnaru</h2>
+                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis, ipsum? Aperiam quidem aliquid doloremque sed odit repudiandae molestias voluptas ipsum praesentium illo quas dolorem quo quis, tenetur eveniet est consequatur!</p>
+                 <a href="#">Tap here to Visit</a>
+             </div>
+         </div>
+         <div class="item">
+             <img src="./gallery/background/field-6288341_1280.jpg">
+             <div class="content">
+                 <p>slider 4</p>
+                 <h2>Aarambha</h2>
+                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis, ipsum? Aperiam quidem aliquid doloremque sed odit repudiandae molestias voluptas ipsum praesentium illo quas dolorem quo quis, tenetur eveniet est consequatur!</p>
+                 <a href="#">Tap here to Visit</a>
+             </div>
+         </div>
+         <div class="item">
+            <img src="./gallery/background/mountains-190055_1280.jpg">
+            <div class="content">
+                <p>slider 5</p>
+                <h2>Krushika</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis, ipsum? Aperiam quidem aliquid doloremque sed odit repudiandae molestias voluptas ipsum praesentium illo quas dolorem quo quis, tenetur eveniet est consequatur!</p>
+                <a href="#navbar">Go To Menu</a>
+            </div>
+        </div>
+         <div class="arrows">
+            <button id="prev"> &lt</button>
+            <button id="next">&gt</button>
+         </div>
+         <div class="thumbnail">
+            <div class="item active">
+                <img src="./gallery/background/backg1.jpeg">
+                <div class="content">
+                    The Sala
+                </div>
+            </div>
+            <div class="item">
+                <img src="./gallery/background/crop.jpg">
+                <div class="content">
+                    Thusha Farm
+                </div>
+            </div>
+            <div class="item">
+                <img src="./gallery/background/farming-6959638_1280.jpg">
+                <div class="content">
+                    Honnaru
+                </div>
+            </div>
+            <div class="item">
+                <img src="./gallery/background/field-6288341_1280.jpg">
+                <div class="content">
+                    Aarambha
+                </div>
+            </div>
+            <div class="item">
+                <img src="./gallery/background/mountains-190055_1280.jpg">
+                <div class="content">
+                    Krushika
+                </div>
+            </div>
+         </div>
+        </div>
+    </div>
+
+
+    <section class="ads">
+        <h1>A <span>UNIQUE</span> EXPERIENCE</h1>
+        <p>A Unique vision you wont find elsewhere</p>
+        <div class="ads-container1 active">
+            <div class="ads-cont">
+                <div class="comp-left">
+                    <div class="comp">
+                        <div class="comp-img">
+                            <img src="./gallery/grow.png" alt="">
+                        </div>
+                        <div class="comp-dis">
+                            <h1>GROW & EAT</h1>
+                        <p>The community grows food for itself, having full control over the means, purity is best ensured</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="comp-right">
+                    <div class="comp">
+                        <div class="comp-img">
+                            <img src="./gallery/farming.png" alt="">
+                        </div>
+                        <div class="comp-dis">
+                            <h1>FARMING</h1>
+                        <p>Preserving farms as food producing lands over timber yards. Farm with us, when you can.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="ads-cont">
+                <div class="comp-left">
+                    <div class="comp">
+                        <div class="comp-img">
+                            <img src="./gallery/wellness.png" alt="">
+                        </div>
+                        <div class="comp-dis">
+                            <h1>AYUR-WELLNESS</h1>
+                        <p>Modern medical aid and a place of 24x7 healthcare for your loved ones today and your tomorrow.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="comp-right">
+                    <div class="comp">
+                        <div class="comp-img">
+                            <img src="./gallery/learn.png" alt="">
+                        </div>
+                        <div class="comp-dis">
+                            <h1>AGRI-LEARNING</h1>
+                        <p>Krushika is complete with an inhouse school of international standards and a million ways to learn at a farm.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="ads-container2">
+            <div class="ads-cont">
+                <div class="comp-left">
+                    <div class="comp">
+                        <div class="comp-img">
+                            <img src="./gallery/connected.png" alt="">
+                        </div>
+                        <div class="comp-dis">
+                            <h1>AGRI-TOURISM</h1>
+                        <p>To sing the saga of our farming. World class workstations and Cutting edge connectivity for farm work-infrastructure.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="comp-right">
+                    <div class="comp">
+                        <div class="comp-img">
+                            <img src="./gallery/luxury.png" alt="">
+                        </div>
+                        <div class="comp-dis">
+                            <h1>RURAL LUXURY</h1>
+                        <p>An upclass and comfortable farm living, with all the necessary amenities among nature</div>
+                    </div>
+                </div>
+            </div>
+            <div class="ads-cont">
+                <div class="comp-left">
+                    <div class="comp">
+                        <div class="comp-img">
+                            <img src="./gallery/carbon.png" alt="">
+                        </div>
+                        <div class="comp-dis">
+                            <h1>CARBON CREDITS</h1>
+                        <p>Obtain carbon credits to all the carbon sequestration you have made possible.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="comp-right">
+                    <div class="comp">
+                        <div class="comp-img">
+                            <img src="./gallery/revolution.png" alt="">
+                        </div>
+                        <div class="comp-dis">
+                            <h1>REVOLUTION</h1>
+                        <p>Quietly pedal a great social and environmental change. Be a part of our revolution, lead us.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- <section class="lil-abt">
+        <div class="lil-cont">
+            <div class="lil-top">
+                <h1>ABOUT</h1>
+                <p>Krushika Farming Community comes together to make a sustainable and luxurious living in the most ethical of ways. Krushika, has over 1000 acres of community farms spanning all directions across bengaluru. Having kept up agriculture since over a decade. now we are looking for people who are passionate about farming to join our community.</p>
+            </div>
+            <div class="lil-mid">
+                <div class="lil-mid-left">
+                    <img src="/gallery/ramesh.jpeg" alt="">
+                    <h1>Name</h1>
+                </div>
+                <div class="lil-mid-right">
+                    <img src="/gallery/kruteam.jpeg" alt="">
+                    <h1>Name</h1>
+                </div>
+            </div>
+            <div class="lil-btm">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem id, vitae distinctio perferendis ratione impedit perspiciatis aliquam fugit ducimus,</p>
+            </div>
+        </div>
+    </section> -->
+
+
+    <section class="contact">
+        <h1>CONTACT US</h1>
+        <div class="contact-cont">
+            <div class="contact-left">
+                <h2>Krushika</h2>
+                <p>Krushika Farming Community comes together to make a sustainable and luxurious living in the most ethical of ways. Krushika, has over 1000 acres of community farms spanning all directions across bengaluru. Having kept up agriculture since over a decade. now we are looking for people who are passionate about farming to join our community.</p> <br>
+                <p>123 Company Street</p>
+                <p>City, Country</p>
+                <p>Email: <a href="#">krushika@gmail.com</a></p>
+                <p>Phone: <a href="#">9988334455</a></p>
+            </div>
+            <div class="contact-right">
+                <form action="#" method="post">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="number" name="number" placeholder="Your Number" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="guid">
+        <h1>INVESTING IN AGRICULTURE</h1>
+        <p>Let us guide you</p>
+        <div class="guid-cont">
+            <div class="guid-left">
+                <div class="guid-dis">
+                    <h2>HOW <span>NOT</span> TO INVEST :</h2>
+                    <li><i>😵‍</i> Invest in a land hoping to farm some day.</li>
+                    <li><i>😖</i> Buy Land without consultation and get fooled.</li>
+                    <li><i>🤢</i> Accumulate land banks and leave them fallow.</li>
+                    <li><i>🤮</i> Start Agriculture without forethought</li> 
+                    <li><i>👎</i> Displace traditional farmers for housing projects</li>
+                </div>
+            </div>
+            <div class="guid-right">
+                <div class="guid-dis">
+                    <h2>THE <span>KRUSHIKA</span> PATH :</h2>
+                    <li><i>🤝</i> Join us and buy land with consultation.</li>
+                    <li><i>👍</i> Support local farmers in cultivating crops.</li>
+                    <li><i>🌿</i> Preserve ecological balance.</li>
+                    <li><i>📈</i> See your investments give returns.</li>
+                    <li><i>🤑</i> Share your profits with the community.</li>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h5>Navigation</h5>
+                <ul class="footer-nav">
+                    <li><a href="#navbar">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#slider">villge</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h5>Contact Us</h5>
+                <p>Krushika - Farming Community,<br>
+                    Site No. 09, 90FT RD, Beside Park<br>
+                    Uttarahalli, Chikkalasandra,<br>
+                    Bengaluru - 560061, KA<br>
+                    Phone: <a href="">9988334455</a> <br>
+                    Email: <a href="">hello@gmail.com</a>
+                </p>
+            </div>
+            <div class="footer-section">
+                <h5>Krushika</h5>
+                <p>Krushika Farming Community: Sustainable, Luxurious Living, Seeking Passionate Farmers.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Thekapila. All Rights Reserved. Designed and Developed by Moulya P L</p>
+            <p>Email: <a href="">krushika@gmail.com</a> | Phone: <a href="">6668889990</a></p>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+    <script src="krushika.js"></script>
+    <script src="https://kit.fontawesome.com/c9f8e1ee01.js" crossorigin="anonymous"></script>
+</body>
+</html>
